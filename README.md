@@ -1,16 +1,130 @@
-# React + Vite
+🚧 Project Status: Work in Progress (قيد التطوير)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+هذا المستودع قيد التطوير النشط حالياً؛ يجري العمل على بناء وتطوير الواجهات الأساسية، وتنظيم قائمة الطعام الرقمية، وتدفقات الطلبات لتقديم تجربة متكاملة لمطعم مدينتي في تعز.
 
-Currently, two official plugins are available:
+مطعم مدينتي — Madinati Restaurant
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+منصة ويب ومتجر إلكتروني لقائمة الطعام والطلبات الرقمية لـ مطعم مدينتي في مدينة تعز، اليمن، مصممة لتوفير تجربة تصفح سلسة وسريعة للوجبات والأطباق اليومية والعائلية مع واجهة عصرية متجاوبة مبنية باستخدام React و Vite.
 
-## React Compiler
+📋 جدول المحتويات
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+نظرة عامة على المشروع
 
-## Expanding the Oxlint configuration
+الحالة الحالية وخارطة الطريق
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+المتطلبات التقنية
+
+التثبيت
+
+تعليمات التشغيل والبناء
+
+الاستخدام
+
+كيفية المساهمة
+
+الدعم والتواصل
+
+🌟 نظرة عامة على المشروع
+
+يهدف مشروع مطعم مدينتي إلى تقديم تجربة رقمية واضحة وسريعة تبرز هوية المطعم في تعز وتسهّل على الزبائن استعراض القائمة والوجبات المتاحة قبل الطلب أو الحضور، مع التركيز على:
+
+واجهة مستخدم سريعة ومتجاوبة: متوافقة مع الهواتف الذكية والشاشات المختلفة.
+
+قائمة طعام منظمة: عرض واضح للأطباق والوجبات وتفاصيلها.
+
+قابلية التوسع: بنية مرنة تتيح إضافة مسارات الطلب، الدفع، أو إدارة المحتوى لاحقاً دون تعقيد.
+
+🧭 الحالة الحالية وخارطة الطريق
+
+المشروع حالياً في مرحلة التطوير النشط (WIP) ولم يكتمل بعد:
+
+[x] تحديد هوية المشروع وبنية الواجهة المبدئية (React + Vite).
+
+[ ] بناء وإكمال مكونات الصفحة الرئيسية وقائمة الطعام (Digital Menu).
+
+[ ] إعداد تدفق سلة الطلبات وتأكيد الطلبات.
+
+[ ] تحسين بيانات SEO والروابط الاجتماعية (OpenGraph) والأيقونات.
+
+[ ] اختبارات الأداء والتجاوب قبل الإطلاق الرسمي.
+
+🛠️ المتطلبات التقنية
+
+قبل البدء بتشغيل المشروع محلياً، تأكد من توفر الأدوات التالية على جهازك:
+
+Node.js (الإصدار 18 أو أحدث مُوصى به).
+
+npm أو pnpm أو yarn (مدير حزم مثبت مع Node.js أو بشكل مستقل).
+
+Git لإدارة النسخ واستنساخ المستودع.
+
+📦 التثبيت
+
+استنساخ المستودع (Clone):
+
+git clone <YOUR_REPOSITORY_URL>
+cd <YOUR_PROJECT_FOLDER>
+
+
+تثبيت الحزم والاعتماديات:
+
+npm install
+
+
+▶️ تعليمات التشغيل والبناء
+
+تشغيل بيئة التطوير المحلية (Development Server):
+
+npm run dev
+
+
+بناء النسخة الإنتاجية (Production Build):
+
+npm run build
+
+
+معاينة نسخة الإنتاج محلياً:
+
+npm run preview
+
+
+🚀 الاستخدام
+
+شغّل خادم التطوير عبر npm run dev وافتح الرابط المحلي الذي يظهر في الطرفية (عادةً http://localhost:5173).
+
+تصفّح الصفحات والمكونات قيد التطوير واختبر استجابة الواجهة على أحجام شاشات مختلفة.
+
+إذا كنت تراجع المشروع كفريق تقني أو مطور، يمكنك متابعة سجل الالتزامات (Commits) والملفات للاطلاع على المراحل المنجزة وما هو قيد البناء.
+
+🤝 كيفية المساهمة
+
+نرحب بالمساهمات والتحسينات والملاحظات التقنية لتطوير المشروع:
+
+قم بعمل Fork للمستودع إلى حسابك.
+
+أنشئ فرعاً جديداً (Branch) لميزتك أو إصلاحك:
+
+git checkout -b feature/improvement-name
+
+
+التزم بتعديلاتك (Commit) برسالة واضحة ومختصرة:
+
+git commit -m "feat: add initial menu layout"
+
+
+ارفع الفرع إلى مستودعك (Push):
+
+git push origin feature/improvement-name
+
+
+افتح Pull Request واشرح التعديلات المقترحة بوضوح.
+
+📬 الدعم والتواصل
+
+للاستفسارات التقنية، أو ملاحظات المراجعة البرمجية، أو التواصل بخصوص المشروع:
+
+حساب GitHub: أضف رابط حسابك على GitHub هنا
+
+البريد الإلكتروني: أضف بريدك الإلكتروني هنا
+
+الموقع: تعز، اليمن
